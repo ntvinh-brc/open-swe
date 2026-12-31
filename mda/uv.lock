@@ -1395,8 +1395,8 @@ wheels = [
 
 [[package]]
 name = "managed-deepagents"
-version = "0.10.4"
-source = { editable = "../../sdks/managed-deepagents/packages/pypi" }
+version = "0.11.7"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "deepagents" },
     { name = "httpx" },
@@ -1408,41 +1408,13 @@ dependencies = [
     { name = "pydantic" },
     { name = "typing-extensions" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "cryptography", marker = "extra == 'test'", specifier = ">=50.0.1" },
-    { name = "deepagents", specifier = ">=0.7.45,<1" },
-    { name = "fastmcp", marker = "extra == 'test'", specifier = ">=4.0.10,<5" },
-    { name = "httpx", specifier = ">=0.28.1,<1" },
-    { name = "langchain", specifier = ">=1.4.6,<2" },
-    { name = "langchain", extras = ["mcp"], marker = "extra == 'test'", specifier = ">=1.4.6,<2" },
-    { name = "langchain-core", specifier = ">=1.9.0,<2" },
-    { name = "langgraph", specifier = ">=1.2.19,<2" },
-    { name = "langgraph-prebuilt", specifier = ">=1.1.1,<2" },
-    { name = "langgraph-sdk", specifier = ">=0.4.13,<0.5" },
-    { name = "mcp", marker = "extra == 'test'", specifier = ">=2.2.0,<3" },
-    { name = "pydantic", specifier = ">=2.7.4,<2.15" },
-    { name = "pyjwt", extras = ["crypto"], marker = "extra == 'test'", specifier = ">=2.13.0" },
-    { name = "pytest", marker = "extra == 'test'", specifier = ">=9.1.1" },
-    { name = "starlette", marker = "extra == 'test'", specifier = ">=1.6.0" },
-    { name = "typing-extensions", specifier = ">=4.12.2,<5" },
-    { name = "uvicorn", marker = "extra == 'test'", specifier = ">=0.54.0,<1" },
-]
-provides-extras = ["test"]
-
-[package.metadata.requires-dev]
-lint = [{ name = "ruff", specifier = ">=0.16.7,<0.18.0" }]
-typing = [
-    { name = "av", specifier = ">=15,<20" },
-    { name = "basedpyright", specifier = ">=1.40.1,<2.0.0" },
-    { name = "fastmcp", specifier = ">=4.0.10,<5" },
-    { name = "langchain", extras = ["mcp"], specifier = ">=1.4.6,<2" },
-    { name = "mcp", specifier = ">=2.2.0,<3" },
-    { name = "pillow", specifier = ">=11" },
-    { name = "stagehand", specifier = "==4.5.0" },
-    { name = "stagehand-middleware", specifier = "==0.1.2" },
-    { name = "ty", specifier = ">=0.0.80,<1.3.1" },
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/81/06/c567741f9ea330e375fa49a7835f243e41dce0edca5ab02d334ab5c2bba0/managed_deepagents-0.11.7-py3-none-macosx_10_12_x86_64.whl", hash = "sha256:d16b8cf3eb814fde2f4a71f95641aec92c636631037faceecb5b33bf5d64d900", size = 4002177, upload-time = "2026-12-22T16:31:17.961Z" },
+    { url = "https://files.pythonhosted.org/packages/da/5e/4c865324ddc3ab4ef10b3c7c62428ea983eb44ecfab92eecdd33e1d883d9/managed_deepagents-0.11.7-py3-none-macosx_11_0_arm64.whl", hash = "sha256:37f075310f248f6d1186dfc0ca9b5e6172db791c53a8471c32c0aa3fea1a8750", size = 3727911, upload-time = "2026-12-22T16:31:20.954Z" },
+    { url = "https://files.pythonhosted.org/packages/63/d8/3dbd5967b8502ecaeed1ba442eb70ed5dc50ee233afb54400896e93e6202/managed_deepagents-0.11.7-py3-none-manylinux2014_aarch64.whl", hash = "sha256:100e22bf9a7402e3157dc93db5d407caeec9f7a2fdc6dcf8d56a352cde3893a5", size = 4129775, upload-time = "2026-12-22T16:31:23.397Z" },
+    { url = "https://files.pythonhosted.org/packages/2b/12/e4c1ee9da04e12d12b9d767b6c12258062a5905e2b29260bb74b0a54f532/managed_deepagents-0.11.7-py3-none-manylinux2014_x86_64.whl", hash = "sha256:b282c6c1c159298f95b8d9c360e989fbe693ae54c158610181c50272bb848e61", size = 4451788, upload-time = "2026-12-22T16:31:25.402Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/39/121ffdc5571d05a1d073016449de6e2a5b610f1c688bd5dd6742190e63cb/managed_deepagents-0.11.7-py3-none-win_amd64.whl", hash = "sha256:dda33bbe5ff62687768cd694fc5fedd2eacbcc1232de3f2168c79c2010a30435", size = 3752517, upload-time = "2026-12-22T16:31:27.107Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/f2/16c9d35695c41bcb138ee8f9007917dc0316184db83956c1740eb1c1f186/managed_deepagents-0.11.7-py3-none-win_arm64.whl", hash = "sha256:1e34a42a24797b4de61759614b59598f14c1a73684f1086f191f24b709dfb289", size = 3590731, upload-time = "2026-12-22T16:31:28.84Z" },
 ]
 
 [[package]]
@@ -1771,7 +1743,7 @@ requires-dist = [
     { name = "langchain-openai", specifier = ">=1.8.11,<2.0.0" },
     { name = "langchain-quickjs", editable = "../vendor/langchain-quickjs" },
     { name = "langsmith", specifier = ">=0.18.1" },
-    { name = "managed-deepagents", editable = "../../sdks/managed-deepagents/packages/pypi" },
+    { name = "managed-deepagents", specifier = ">=0.11.7" },
     { name = "markdownify", specifier = "==1.2.3" },
     { name = "mcp", specifier = ">=2.2.0" },
     { name = "open-swe-runtime-api", editable = "../packages/runtime-api" },

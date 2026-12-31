@@ -1,6 +1,6 @@
 .git
-.env
-.env.*
+**/.env
+**/.env.*
 *.pem
 *.key
 *.crt
@@ -9,7 +9,8 @@ node_modules
 __pycache__
 .pytest_cache
 .ruff_cache
-.venv
+**/.venv
+**/.mda
 .DS_Store
 logs.txt
 ui/node_modules
